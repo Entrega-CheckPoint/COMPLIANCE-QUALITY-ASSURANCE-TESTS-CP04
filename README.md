@@ -5,13 +5,12 @@
 
 ## Estrutura do Projeto
 
-- src/main/java/br/com/fiap/apdex/Apdex.java → Classe principal de cálculo
-- src/test/java/br/com/fiap/apdex/ApdexTest.java → Classe de testes automatizados
+- src/main/java/br/com/fiap/apdex/Apdex.java → Classe principal
+- src/test/java/br/com/fiap/apdex/ApdexTest.java → Classe de testes
 
 ## Sobre o Projeto
 
-Este projeto acadêmico em Java implementa o cálculo do índice **Apdex (Application Performance Index)**, utilizado para medir a satisfação do usuário em relação ao desempenho de aplicações.  
-O trabalho foi desenvolvido como exercício prático para a disciplina _Compliance, Quality Assurance & Tests_, com foco em boas práticas de programação e testes unitários.
+Este projeto acadêmico em Java implementa o cálculo do índice **Apdex (Application Performance Index)**, utilizado para medir a satisfação do usuário em relação ao desempenho de aplicações.
 
 ## Definição
 
