@@ -1,20 +1,21 @@
-# COMPLIANCE-QUALITY-ASSURANCE-TESTS-CP04
+# APDEX INDEX CALCULATOR - CP04
 
 - Francesco M Di Benedetto
 - RM557313
 
-## Estrutura
+## Estrutura do Projeto
 
-- src/main/java/br/com/fiap/apdex/Apdex.java → Classe principal
-- src/test/java/br/com/fiap/apdex/ApdexTest.java → Classe de testes
+- src/main/java/br/com/fiap/apdex/Apdex.java → Classe principal de cálculo
+- src/test/java/br/com/fiap/apdex/ApdexTest.java → Classe de testes automatizados
 
-## APDEX Calculator
+## Sobre o Projeto
 
-Projeto em Java para cálculo do índice **Apdex (Application Performance Index)**.
+Este projeto acadêmico em Java implementa o cálculo do índice **Apdex (Application Performance Index)**, utilizado para medir a satisfação do usuário em relação ao desempenho de aplicações.  
+O trabalho foi desenvolvido como exercício prático para a disciplina _Compliance, Quality Assurance & Tests_, com foco em boas práticas de programação e testes unitários.
 
 ## Definição
 
-O Apdex é uma métrica que avalia a satisfação do usuário em relação ao tempo de resposta de aplicações, com valores variando de 0 a 1:
+O índice Apdex varia de **0 a 1**, sendo interpretado da seguinte forma:
 
 - 0.94 – 1.00 → Excelente
 - 0.85 – 0.93 → Bom
@@ -30,3 +31,11 @@ Apdex = (Satisfeitas + (Toleráveis / 2)) / Total de Amostras
 - Java 17
 - Maven
 - JUnit 5
+
+## Objetivo
+
+A proposta é praticar:
+
+- Implementação de métricas de qualidade de software;
+- Escrita de testes unitários com JUnit 5;
+- Organização de projeto em padrão Maven.
